@@ -13,9 +13,13 @@ private:
 
 	std::vector<SelectedProduct> shoppingCart;
 
+	static unsigned int lastId;
+
 public:
 	Customer(unsigned int id, const std::string& lastname, const std::string& firstname);
 
 	void addProductToShoppingCart(Product& product, unsigned int quantity);
+
+	static unsigned int nextId();
 };
 

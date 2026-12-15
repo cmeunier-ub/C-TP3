@@ -2,6 +2,8 @@
 #include <stdexcept>
 #include <algorithm>
 
+unsigned int Customer::lastId = 0;
+
 Customer::Customer(unsigned int id, const std::string& lastname, const std::string& firstname)
 	: id(id), lastname(lastname), firstname(firstname)
 {
@@ -23,4 +25,9 @@ void Customer::addProductToShoppingCart(Product& product, unsigned int quantity)
 		it->setSelectedQuantity(it->getSelectedQuantity() + quantity);
 
 	product.setAvailableQuantity(availableQuantity - quantity);
+}
+
+unsigned int Customer::nextId()
+{
+	return ++Customer::lastId;
 }
