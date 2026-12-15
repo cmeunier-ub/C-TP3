@@ -7,5 +7,8 @@ int main()
 	//Test Shop creation
 	Shop s;
 
+	s.addProduct("GTA VI", "Best videogame ever", 50, 80.00);
+	s.addProduct("Cahier", "Cahier à spirales A4", 100, 3.50);
+
 	return 0;
 }
