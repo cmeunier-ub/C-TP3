@@ -12,8 +12,10 @@ int main()
 	//Test customer creation
 	Customer c1(1, "MEUNIER", "Charles");
 
-	//Test selectedProduct creation
-	SelectedProduct sp1(p1, 5);
+	//Test adding product to customer shopping cart
+	c1.addProductToShoppingCart(p1, 2);
+	c1.addProductToShoppingCart(p1, 1);
+	c1.addProductToShoppingCart(p1, 100);
 
 	return 0;
 }
