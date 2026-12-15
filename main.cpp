@@ -3,6 +3,7 @@
  */
 #include "Product.h"
 #include "Customer.h"
+#include "SelectedProduct.h"
 int main()
 {
 	//Test product creation
@@ -10,6 +11,9 @@ int main()
 
 	//Test customer creation
 	Customer c1(1, "MEUNIER", "Charles");
+
+	//Test selectedProduct creation
+	SelectedProduct sp1(p1, 5);
 
 	return 0;
 }
