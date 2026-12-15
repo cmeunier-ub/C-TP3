@@ -16,5 +16,7 @@ public:
 	Product& findProduct(unsigned int id);
 	
 	void addCustomer(const std::string& lastname, const std::string& firstname);
+	const Customer& findCustomer(unsigned int id) const;
+	Customer& findCustomer(unsigned int id);
 };
 

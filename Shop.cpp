@@ -36,3 +36,23 @@ void Shop::addCustomer(const std::string& lastname, const std::string& firstname
 {
 	customers.emplace_back(Customer::nextId(), lastname, firstname);
 }
+
+const Customer& Shop::findCustomer(unsigned int id) const
+{
+	auto it = std::find_if(customers.begin(), customers.end(), [id](auto c) { return c.getId() == id; });
+
+	if (it == customers.end())
+		throw std::runtime_error("Customer not found.");
+
+	return *it;
+}
+
+Customer& Shop::findCustomer(unsigned int id)
+{
+	auto it = std::find_if(customers.begin(), customers.end(), [id](auto c) { return c.getId() == id; });
+
+	if (it == customers.end())
+		throw std::runtime_error("Customer not found.");
+
+	return *it;
+}
