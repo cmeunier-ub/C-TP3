@@ -5,3 +5,18 @@ Product::Product(unsigned int id, const std::string& title, const std::string& d
 {
 
 }
+
+unsigned int Product::getId() const
+{
+	return id;
+}
+
+unsigned int Product::getAvailableQuantity() const
+{
+	return availableQuantity;
+}
+
+void Product::setAvailableQuantity(unsigned int value)
+{
+	availableQuantity = value;
+}

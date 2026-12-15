@@ -12,5 +12,10 @@ private:
 
 public:
 	Product(unsigned int id, const std::string& title, const std::string& description, unsigned int avaialableQuantity, float price);
+
+	unsigned int getId() const;
+	unsigned int getAvailableQuantity() const;
+
+	void setAvailableQuantity(unsigned int value);
 };
 
