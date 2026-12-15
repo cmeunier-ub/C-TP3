@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 #include "Product.h"
+#include "SelectedProduct.h"
 
 class Customer
 {
@@ -10,7 +11,11 @@ private:
 	std::string lastname;
 	std::string firstname;
 
+	std::vector<SelectedProduct> shoppingCart;
+
 public:
 	Customer(unsigned int id, const std::string& lastname, const std::string& firstname);
+
+	void addProductToShoppingCart(Product& product, unsigned int quantity);
 };
 
