@@ -14,7 +14,10 @@ int main()
 	Product& notConstProduct = s.findProduct(2);
 
 	s.addCustomer("MEUNIER", "Charles");
-	s.addCustomer("CHASSEL", "Quantin");
+	s.addCustomer("CHASSEL", "Quentin");
+
+	const Customer& constCustomer = s.findCustomer(1);
+	Customer& notConstCustomer = s.findCustomer(2);
 
 	return 0;
 }
