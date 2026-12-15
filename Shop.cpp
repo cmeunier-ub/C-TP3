@@ -1,4 +1,5 @@
 #include "Shop.h"
+#include <stdexcept>
 
 Shop::Shop()
 {
@@ -8,6 +9,26 @@ Shop::Shop()
 void Shop::addProduct(const std::string& title, const std::string& description, unsigned int availableQuantity, float price)
 {
 	products.emplace_back(Product::nextId(), title, description, availableQuantity, price);
+}
+
+const Product& Shop::findProduct(unsigned int id) const
+{
+	auto it = std::find_if(products.begin(), products.end(), [id](auto p) { return p.getId() == id; });
+
+	if (it == products.end())
+		throw std::runtime_error("Product not found.");
+
+	return *it;
+}
+
+Product& Shop::findProduct(unsigned int id)
+{
+	auto it = std::find_if(products.begin(), products.end(), [id](auto p) { return p.getId() == id; });
+
+	if (it == products.end())
+		throw std::runtime_error("Product not found.");
+
+	return *it;
 }
 
 void Shop::addCustomer(const std::string& lastname, const std::string& firstname)
