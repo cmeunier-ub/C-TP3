@@ -10,6 +10,8 @@ private:
 	unsigned int availableQuantity;
 	float price;
 
+	static unsigned int lastId;
+
 public:
 	Product(unsigned int id, const std::string& title, const std::string& description, unsigned int avaialableQuantity, float price);
 
@@ -17,5 +19,7 @@ public:
 	unsigned int getAvailableQuantity() const;
 
 	void setAvailableQuantity(unsigned int value);
+
+	static unsigned int nextId();
 };
 
