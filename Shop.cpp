@@ -23,12 +23,13 @@ const Product& Shop::findProduct(unsigned int id) const
 
 Product& Shop::findProduct(unsigned int id)
 {
-	auto it = std::find_if(products.begin(), products.end(), [id](auto p) { return p.getId() == id; });
+	for (auto& p : products)
+	{
+		if (p.getId() == id)
+			return p;
+	}
 
-	if (it == products.end())
-		throw std::runtime_error("Product not found.");
-
-	return *it;
+	throw std::runtime_error("Product not found.");
 }
 
 void Shop::addCustomer(const std::string& lastname, const std::string& firstname)
