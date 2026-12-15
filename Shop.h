@@ -12,5 +12,7 @@ public:
 	Shop();
 
 	void addProduct(const std::string& title, const std::string& description, unsigned int availableQuantity, float price);
+	
+	void addCustomer(const std::string& lastname, const std::string& firstname);
 };
 
