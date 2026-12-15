@@ -5,3 +5,18 @@ SelectedProduct::SelectedProduct(const Product& product, unsigned int selectedQu
 {
 
 }
+
+const Product& SelectedProduct::getProduct() const
+{
+	return product;
+}
+
+unsigned int SelectedProduct::getSelectedQuantity() const
+{
+	return selectedQuantity;
+}
+
+void SelectedProduct::setSelectedQuantity(unsigned int value)
+{
+	selectedQuantity = value;
+}

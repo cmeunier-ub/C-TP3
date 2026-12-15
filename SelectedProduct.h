@@ -8,5 +8,10 @@ private:
 
 public:
 	SelectedProduct(const Product& product, unsigned int selectedQuantity);
+
+	const Product& getProduct() const;
+
+	unsigned int getSelectedQuantity() const;
+	void setSelectedQuantity(unsigned int value);
 };
 
