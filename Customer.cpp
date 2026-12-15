@@ -10,6 +10,11 @@ Customer::Customer(unsigned int id, const std::string& lastname, const std::stri
 
 }
 
+unsigned int Customer::getId() const
+{
+	return id;
+}
+
 void Customer::addProductToShoppingCart(Product& product, unsigned int quantity)
 {
 	unsigned int availableQuantity = product.getAvailableQuantity();
