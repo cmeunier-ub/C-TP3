@@ -1,0 +1,16 @@
+#pragma once
+#include <string>
+
+class Product
+{
+private:
+	unsigned int id;
+	std::string title;
+	std::string description;
+	unsigned int availableQuantity;
+	float price;
+
+public:
+	Product(unsigned int id, const std::string& title, const std::string& description, unsigned int avaialableQuantity, float price);
+};
+
