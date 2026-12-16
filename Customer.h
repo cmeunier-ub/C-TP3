@@ -21,6 +21,7 @@ public:
 	unsigned int getId() const;
 	const std::string& getLastname() const;
 	const std::string& getFirstname() const;
+	const std::vector<SelectedProduct>& getShoppingCart();
 
 	void addProductToShoppingCart(Product& product, unsigned int quantity);
 

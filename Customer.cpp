@@ -25,6 +25,11 @@ const std::string& Customer::getFirstname() const
 	return firstname;
 }
 
+const std::vector<SelectedProduct>& Customer::getShoppingCart()
+{
+	return shoppingCart;
+}
+
 void Customer::addProductToShoppingCart(Product& product, unsigned int quantity)
 {
 	unsigned int availableQuantity = product.getAvailableQuantity();
