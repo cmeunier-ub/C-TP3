@@ -15,6 +15,16 @@ unsigned int Customer::getId() const
 	return id;
 }
 
+const std::string& Customer::getLastname() const
+{
+	return lastname;
+}
+
+const std::string& Customer::getFirstname() const
+{
+	return firstname;
+}
+
 void Customer::addProductToShoppingCart(Product& product, unsigned int quantity)
 {
 	unsigned int availableQuantity = product.getAvailableQuantity();

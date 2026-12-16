@@ -19,6 +19,8 @@ public:
 	Customer(unsigned int id, const std::string& lastname, const std::string& firstname);
 
 	unsigned int getId() const;
+	const std::string& getLastname() const;
+	const std::string& getFirstname() const;
 
 	void addProductToShoppingCart(Product& product, unsigned int quantity);
 
