@@ -24,6 +24,7 @@ public:
 	const std::vector<SelectedProduct>& getShoppingCart();
 
 	void addProductToShoppingCart(Product& product, unsigned int quantity);
+	void clearShoppingCart();
 
 	static unsigned int nextId();
 };

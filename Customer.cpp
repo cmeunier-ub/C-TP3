@@ -47,6 +47,11 @@ void Customer::addProductToShoppingCart(Product& product, unsigned int quantity)
 	product.setAvailableQuantity(availableQuantity - quantity);
 }
 
+void Customer::clearShoppingCart()
+{
+	shoppingCart.clear();
+}
+
 unsigned int Customer::nextId()
 {
 	return ++Customer::lastId;
