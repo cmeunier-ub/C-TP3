@@ -2,6 +2,7 @@
  * Entry point of the application
  */
 #include "Shop.h"
+#include "OrderedProduct.h"
 int main()
 {
 	//Test Shop creation
@@ -15,6 +16,8 @@ int main()
 
 	Customer& quentin = s.findCustomer(2);
 	quentin.addProductToShoppingCart(s.findProduct(1), 1);
+
+	OrderedProduct op(s.findProduct(1), 1);
 
 	return 0;
 }
