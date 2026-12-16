@@ -3,6 +3,7 @@
  */
 #include "Shop.h"
 #include "OrderedProduct.h"
+#include "Order.h"
 int main()
 {
 	//Test Shop creation
@@ -17,7 +18,8 @@ int main()
 	Customer& quentin = s.findCustomer(2);
 	quentin.addProductToShoppingCart(s.findProduct(1), 1);
 
-	OrderedProduct op(s.findProduct(1), 1);
+	
+	Order order(quentin);
 
 	return 0;
 }
